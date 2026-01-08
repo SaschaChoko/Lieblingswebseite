@@ -1,0 +1,79 @@
+.nav ul {
+    display: flex;
+    gap: 24px; /* Hier ist der Abstand zwischen den Elementen(Links)*/
+    list-style: none; /* Ich mache hier Punkten auf die linke Seite weg*/
+    margin: 0;
+    padding: 0;/* Hier mache ich Abstand zwischen den Text und Grenzen bisschen größer*/
+    justify-content: center;
+}
+.nav ul a {
+    text-decoration: none; /* Untersctreichungen mahce ich weg*/
+    color: black;
+    font-weight: 700;
+    font-size: 1.1rem;
+
+    padding: 8px 14px; /* Abstand zwischen text und Grenzen*/
+    border-radius: 6px;
+
+    display: flex;
+    align-items: center;
+    background-color: aqua;
+}
+
+.header {
+    background-color: #000000;       
+    color: #fff;
+    padding: 20px; /* Abstand zwischen Text und Grenzen*/
+    text-align: center;
+}
+
+.h1 header{
+    font-size: 2em; /*Ich vergrößere hier die Blockgröße*/
+}
+
+body {
+    font-family: "Space Grotesk", sans-serif; /*Hier wollte ich anderer Schrift hinzufügen*/
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+.hamilton {
+    width: 250px; /*Einstellungen für Bilder*/
+    height: 350px;
+    border-radius: 10px; /*Kanten abrunden*/
+    border-color: aqua;
+    object-fit: cover;
+
+}
+.start {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer {
+    text-align: center;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* Hier ist der Abstand zwischen den Elementen(Links)*/
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+.image-block img {
+    width: 250px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.text-block {
+    max-width: 600px;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
